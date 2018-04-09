@@ -4,3 +4,6 @@
 
 # Font-Awsome and React
 Offical doc here: [link](https://www.npmjs.com/package/@fortawesome/react-fontawesome)
+
+# Deploying the app
+- using serve: `yarn serve --p 8181`
